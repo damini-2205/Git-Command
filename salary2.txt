@@ -1,0 +1,2 @@
+Salary of Employee2 =56000
+ 
